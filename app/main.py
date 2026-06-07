@@ -3,6 +3,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api.routes import api_router
 
+import utils.transport
+import utils.session
 # Configure structured logging
 logging.basicConfig(
     level=logging.INFO,
